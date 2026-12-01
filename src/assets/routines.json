@@ -349,6 +349,16 @@
     ],
     "sources": [
       {
+        "label": "Vogue 2026",
+        "site": "Vogue",
+        "link": "https://www.vogue.com/article/a-deep-dive-into-hailey-biebers-many-many-face-masks",
+        "favicon": "https://www.vogue.com/favicon.ico",
+        "date": "November 15, 2026",
+        "image": "https://assets.vogue.com/photos/6afa0f068b2e24462f0b52ce/master/w_2560%2Cc_limit/SnapInsta.to_902621270_18675304450037292_2186555865296106515_n.jpg",
+        "headline": "A Deep Dive Into Hailey Bieber's Many, Many Face Masks",
+        "summary": "Vogue identifies Rhode Caffeine Reset Sculpting Cream Mask and Peptide Eye Prep in photos Hailey shared on Instagram."
+      },
+      {
         "label": "Vogue 2025",
         "site": "Vogue",
         "link": "https://www.vogue.com/article/hailey-bieber-beauty-secrets",
@@ -394,6 +404,20 @@
           "product": "Water",
           "link": "https://www.vogue.com/article/hailey-bieber-beauty-secrets",
           "description": "<p>In her streamlined morning routine, Hailey starts with the basics: a splash of water to rinse away the remnants of her nighttime skin care. This keeps the morning cleanse gentle, which makes sense for the dry, sensitive skin she has described.</p>"
+        },
+        {
+          "time": "am",
+          "title": "Face Mask (Optional)",
+          "product": "Rhode Caffeine Reset Sculpting Cream Mask",
+          "link": "https://www.rhodeskin.com/products/caffeine-reset",
+          "description": "<p>On mornings when you want a rinse-off mask, apply it to clean, dry skin for at least 10 minutes, then rinse and pat dry before continuing. Vogue identified this cream mask in Hailey's November 2026 Instagram photos.</p>"
+        },
+        {
+          "time": "am",
+          "title": "Under-Eye Patches (Optional)",
+          "product": "Rhode Peptide Eye Prep",
+          "link": "https://www.rhodeskin.com/products/peptide-eye-prep-rhode-logo",
+          "description": "<p>Place the patches on clean, dry under-eyes for 10 to 15 minutes, then remove and discard. Vogue spotted them in Hailey's November 2026 photos and reported that she wears them out for coffee or to the gym.</p>"
         },
         {
           "time": "am",
@@ -2431,7 +2455,7 @@
     "routine_name": "Julianne Moore's Routine",
     "id": 17,
     "time": 8,
-    "point_description": "A regimented skin-protective routine built around gentle cleansing, targeted serums, red-carpet RéVive treatments, neck and eye care, facial massage, nighttime oil, and daily sunscreen.",
+    "point_description": "Daytime vitamin C and sunscreen, evening vitamin A, and daily neck care, with extras from earlier interviews and red-carpet prep.",
     "celebrity_face_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Julianne%20Moore-60954.jpg",
     "celebrity_image_credit": "Harald Krichel",
     "celebrity_image_license": "CC BY-SA 4.0",
@@ -2446,6 +2470,15 @@
       "dark_spots_and_sun_damage"
     ],
     "sources": [
+      {
+        "label": "Vogue Adria 2026",
+        "site": "Vogue Adria",
+        "link": "https://vogueadria.com/julianne-moore-mature-skin-routine/",
+        "favicon": "https://vogueadria.com/favicon.ico",
+        "date": "November 6, 2026",
+        "headline": "Julianne Moore's 4 Golden Rules for Mature Skin Are Simpler Than You Think",
+        "summary": "Moore describes the routine she follows on facialist Fabricio Ormonde's advice. The article identifies her daytime iS Clinical vitamin C serum, evening Environ vitamin A serum, Revision neck cream, and daily Bioré sunscreen."
+      },
       {
         "label": "Harper's Bazaar 2026",
         "site": "Harper's Bazaar",
@@ -2496,7 +2529,7 @@
           "title": "Vitamin C Serum",
           "product": "iS Clinical Pro-Heal Serum Advance+",
           "link": "https://www.amazon.com/dp/B007WB8UUC?tag=theskinrout07-20",
-          "description": "<p>Press on vitamin C in the morning only. Marie Claire says Moore has a vitamin C serum she only uses in the morning, and Vogue's product lineup identifies iS Clinical Pro-Heal Serum Advance+ in her routine.</p>"
+          "description": "<p>Apply in the morning before moisturizer and sunscreen. In her November 2026 Vogue Adria interview, Moore says a daytime vitamin C serum is one of the steps she follows on facialist Fabricio Ormonde's advice. The article identifies it as iS Clinical Pro-Heal Serum Advance+.</p>"
         },
         {
           "time": "am",
@@ -2514,17 +2547,17 @@
         },
         {
           "time": "am",
-          "title": "Vitamin A Cream",
+          "title": "Antioxidant Moisturizer (Optional)",
           "product": "Environ Youth EssentiA Antioxidant Defence Creme",
           "link": "https://skincare.dermaconcepts.com/products/antioxidant-defence-creme",
-          "description": "<p>Use as the Environ step in her targeted treatment sequence. Marie Claire says Moore's facialist turned her on to a vitamin A cream combination, and Vogue lists Environ Youth EssentiA Antioxidant Defence Creme in her routine.</p><p>Vogue also lists <a href=\"https://environskincare.co.uk/vita-peptide-c-quence-serum-3/\" target=\"_blank\" rel=\"noopener noreferrer\">Environ Youth EssentiA Vita-Peptide C-Quence Serum 3</a> as part of the same Environ lineup.</p>"
+          "description": "<p>Smooth on before sunscreen if you want a moisturizer. Moore included this Environ cream in her 2023 Vogue routine. Her 2026 Vogue Adria feature places the vitamin A serum in the evening.</p>"
         },
         {
           "time": "am",
           "title": "Neck Cream",
           "product": "Revision Skincare Nectifirm Advanced",
           "link": "https://www.amazon.com/dp/B0CYN2CK73?tag=theskinrout07-20",
-          "description": "<p>Smooth onto the neck before eye cream. Vogue says Moore applies Revision Skincare's firming neck cream after her serums.</p><p>For the newer RéVive red-carpet version, Harper's Bazaar also names <a href=\"https://reviveskincare.com/products/lissant-line-smoothing-neck-serum\" target=\"_blank\" rel=\"noopener noreferrer\">RéVive Lissant Line-Smoothing Neck Serum</a>, a targeted neck serum used in the same event-prep product family.</p>"
+          "description": "<p>Smooth onto the neck and décolletage. Vogue Adria identifies Revision Skincare Nectifirm Advanced as Moore's favorite neck cream and says she uses it daily.</p><p>For red-carpet prep, Harper's Bazaar also names <a href=\"https://reviveskincare.com/products/lissant-line-smoothing-neck-serum\" target=\"_blank\" rel=\"noopener noreferrer\">RéVive Lissant Line-Smoothing Neck Serum</a>.</p>"
         },
         {
           "time": "am",
@@ -2545,7 +2578,7 @@
           "title": "SPF",
           "product": "Bioré UV Aqua Rich Watery Essence SPF 50+ PA++++",
           "link": "https://tidd.ly/4xiSMuj",
-          "description": "<p>Finish with sunscreen whenever going outside. Marie Claire says Moore does her whole skincare routine plus sunscreen before walking her dogs, and Vogue names Bioré UV Aqua Rich Watery Essence SPF 50+ PA++++ as her SPF.</p>"
+          "description": "<p>Finish the morning routine with sunscreen. Vogue Adria names Bioré UV Aqua Rich Watery Essence as Moore's favorite and reports that daily sun protection has been a priority since she was young.</p>"
         }
       ],
       "pm": [
@@ -2565,10 +2598,10 @@
         },
         {
           "time": "pm",
-          "title": "Vitamin A Cream",
-          "product": "Environ Youth EssentiA Antioxidant Defence Creme",
-          "link": "https://skincare.dermaconcepts.com/products/antioxidant-defence-creme",
-          "description": "<p>Use the Environ treatment step at night as part of the same serum-and-cream sequence. Marie Claire says Moore uses a vitamin A cream combination from her facialist, while Vogue identifies Environ products in her routine.</p>"
+          "title": "Vitamin A Serum",
+          "product": "Environ Youth EssentiA Vita-Peptide C-Quence Serum 3",
+          "link": "https://environskincare.co.uk/vita-peptide-c-quence-serum-3/",
+          "description": "<p>Vogue Adria identifies this Environ serum as the evening vitamin A treatment recommended by Moore's facialist, Fabricio Ormonde. Environ lists Serum 3 as a higher-strength step in its vitamin A range.</p><p>Her earlier Vogue routine also included <a href=\"https://skincare.dermaconcepts.com/products/antioxidant-defence-creme\" target=\"_blank\" rel=\"noopener noreferrer\">Environ Youth EssentiA Antioxidant Defence Creme</a>.</p>"
         },
         {
           "time": "pm",
